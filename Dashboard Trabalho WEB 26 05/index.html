@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Trabalho</title>
+    <link rel="stylesheet" href="styles.css">
+    <link 
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0"
+        rel="stylesheet"
+    />
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="leftheader">
+                <img class="logoimage" src="/imgs/logoandname.jpg" alt="logo-img">
+                <div class="headerselection">
+                    <span class="material-symbols-outlined">grid_view</span>
+                    <span class="headertext">Overview</span>
+                </div>
+                <div class="headerselection">
+                    <span class="material-symbols-outlined">mobiledata_arrows</span>
+                    <span class="headertext">Transaction</span>
+                </div>
+                <div class="headerselection">
+                    <span class="material-symbols-outlined">mark_as_unread</span>
+                    <span class="headertext">Invoice</span>
+                </div>
+                <div class="headerselection">
+                    <span class="material-symbols-outlined">browse_activity</span>
+                    <span class="headertext">Activity</span>
+                </div>
+            </div>
+            <div class="rightheader">
+                <div class="light-darkmode">
+                    <div class="lightmode">
+                        <span id="darklightmodes" class="material-symbols-outlined">wb_sunny</span>
+                    </div>
+                    <div class="darkmode">
+                        <span id="darklightmodes" class="material-symbols-outlined">bedtime</span>
+                    </div>
+                </div>
+                <div class="headermenuselection">
+                    <span id="rightheadermenu" class="material-symbols-outlined">notifications</span>
+                </div>
+                <div class="headermenuselection">
+                    <span id="rightheadermenu" class="material-symbols-outlined">settings</span>
+                </div>
+                <div class="profileicon"></div>
+            </div>
+        </div>
+        <main>
+            <aside class="cardinfo">
+                <h3>My Card</h3>
+                <div class="cardvisual">
+                    <div class="topinfo">
+                        <span class="cardcompanyname">Sakuku</span>
+                        <span id="proximitypayment" class="material-symbols-outlined">contactless</span>
+                    </div>
+                    <div class="bottomlefttopinfo">
+                        <span class="cardtext">OMI GUSTY</span>
+                        <span class="cardtext">06/24</span>
+                    </div>
+                    <div class="bottominfo">
+                        <div class="bottomleftbottominfo">
+                            <span class="cardnumber">1234</span>
+                            <span class="cardnumber">1234</span>
+                            <span class="cardnumber">1234</span>
+                            <span class="cardnumber">1234</span>
+                        </div>
+                        <div class="bottomrightinfo">
+                            <div class="borderlight">
+                                <span id="horizontalsplit" class="material-symbols-outlined">horizontal_split</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="container-balance-currency">
+                    <div class="balance">
+                        <div class="topbalance">
+                            <h4 >Your Balance</h4>
+                        </div>
+                        <div class="bottombalance">
+                            <span class="balance-currency-info1">$128,320</span>
+                            <div class="balance-info2">
+                                <span id="balance-icon1" class="material-symbols-outlined">arrow_upward</span>
+                                <span id="balance-text1">23.12%</span>
+                            </div>
+                            <div class="balance-info2">
+                                <span id="balance-icon2" class="material-symbols-outlined">arrow_upward</span>
+                                <span id="balance-text2">23.12%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="currency">
+                        <div class="topcurrency">
+                            <h4>Currency</h4>
+                            <h4>Status</h4>
+                        </div>
+                        <div class="bottomcurrency">
+                            <span class="balance-currency-info1">USD/ US Dollar</span>
+                            <span class="balance-currency-info1">Active</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="addcard">
+                    <span id="addicon" class="material-symbols-outlined">add</span>
+                    <span class="addcard-text">Add card</span>
+                </div>
+                <div class="quick-transfer-container">
+                    <h3>Quick Transfer</h3>
+                    <div class="gray-profiles-select">
+                        <span class="grayprofile"></span>
+                        <span class="grayprofile"></span>
+                        <span class="grayprofile"></span>
+                        <span class="grayprofile"></span>
+                        <span class="grayprofile"></span>
+                        <span id="arrow-profiles" class="material-symbols-outlined">arrow_forward_ios</span>
+                    </div>
+                    <h4 id="cardnumberh4">Card Number</h4>
+                    <input class="cardnumberinput" type="text" placeholder="1234 2345 7379 90">
+                    <div class="transferbuttons">
+                        <div class="sendbox">
+                            <span class="transferbuttonstext">Send money</span>
+                        </div>
+                        <div class="savedraft">
+                            <span class="transferbuttonstext">Save as Draft</span>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+            <div class="main-content">
+                <div class="fourboxes">
+                    <div id="mybalance" class="box">
+                        <h4 class="boxtext">My Balance</h4>
+                        <span class="balance-currency-info1">$128,320</span>
+                    </div>
+                    <div id="income" class="box2">
+                        <div class="box2first">
+                            <h4 class="boxtext">Income</h4>
+                            <span class="balance-currency-info1">$128,320</span>
+                        </div>
+                        <div class="box2second">
+                            <span id="iconbox2" class="material-symbols-outlined">arrow_upward</span>
+                            <span id="iconbox2">11.09%</span>
+                        </div>
+                    </div>
+                    <div id="savings" class="box2">
+                        <div class="box2first">
+                            <h4 class="boxtext">Savings</h4>
+                            <span class="balance-currency-info1">$128,320</span>
+                        </div>
+                        <div class="box2second">
+                            <span id="iconbox2" class="material-symbols-outlined">arrow_upward</span>
+                            <span id="iconbox2">11.09%</span>
+                        </div>
+                    </div>
+                    <div id="expense" class="box">
+                        <h4 class="boxtext">Expense</h4>
+                        <span class="balance-currency-info1">$128,320</span>
+                    </div>
+                </div>
+                <div class="graphmoneyflow-mysavings">
+                    <div class="graphMoneyFlow">
+                        <div class="graphtop">
+                            <h3>Money Flow</h3>
+                            <div class="graphtopright">
+                                <div class="graphtoprightmoneyflow">
+                                    <span class="boxtext">Money Flow</span>
+                                </div>
+                                <div id="IconsAndMonth">
+                                    <span id="calendaricon" class="material-symbols-outlined">event_note</span>
+                                    <span class="boxtext">6 Month</span>
+                                    <span id="calendaricon" class="material-symbols-outlined">keyboard_arrow_down</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="graphMoneyFlowbottom">
+                            <div class="sidegraphvalues">
+                                <span class="graphvaluesNmonths">$100k</span>
+                                <span class="graphvaluesNmonths">$75k</span>
+                                <span class="graphvaluesNmonths">$50k</span>
+                                <span class="graphvaluesNmonths">$25k</span>
+                                <span class="graphvaluesNmonths">$0k</span>
+                            </div>
+                            <div class="mainLinegraphNmonths">
+                                <img id="MainLineGraph" src="/imgs/mainLineGraph.jpg" alt="Linegraph">
+                                <div class="monthsofthegraph">
+                                    <span class="graphvaluesNmonths">Jan</span>
+                                    <span class="graphvaluesNmonths">Feb</span>
+                                    <span class="graphvaluesNmonths">Mar</span>
+                                    <span class="graphvaluesNmonths">Apr</span>
+                                    <span class="graphvaluesNmonths">May</span>
+                                    <span class="graphvaluesNmonths">Jun</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="MySavings">
+                        <div class="topMySavings">
+                            <h3>My Savings</h3>
+                            <span class="ViewAll">View all</span>
+                        </div>
+                        <div class="savingboxescontainer">
+                            <div class="Savingsboxes">
+                                <div class="savedbox">
+                                    <span class="savedBoxText">Gaming PC</span>
+                                    <div class="amountMoneyBar">
+                                        <span class="savedBoxElement1"></span>
+                                        <span class="savedBoxElement2"></span>
+                                    </div>
+                                </div>
+                                <span class="amountValue">$309</span>
+                            </div>
+                        </div>
+                        <div class="savingboxescontainer">
+                            <div class="Savingsboxes">
+                                <div class="savedbox">
+                                    <span class="savedBoxText">New House</span>
+                                    <div class="amountMoneyBar">
+                                        <span class="savedBoxElement3"></span>
+                                        <span class="savedBoxElement4"></span>
+                                    </div>
+                                </div>
+                                <span class="amountValue">$950</span>
+                            </div>
+                        </div>
+                        <div class="savingboxescontainer">
+                            <div class="Savingsboxes">
+                                <div class="savedbox">
+                                    <span class="savedBoxText">Summer trip</span>
+                                    <div class="amountMoneyBar">
+                                        <span class="savedBoxElement5"></span>
+                                        <span class="savedBoxElement6"></span>
+                                    </div>
+                                </div>
+                                <span class="amountValue">$550</span>
+                            </div>
+                        </div>
+                        <div class="savingboxescontainer">
+                            <div class="Savingsboxes">
+                                <div class="savedbox">
+                                    <span class="savedBoxText">Wedding</span>
+                                    <div class="amountMoneyBar">
+                                        <span class="savedBoxElement7"></span>
+                                        <span class="savedBoxElement8"></span>
+                                    </div>
+                                </div>
+                                <span class="amountValue">$620</span>
+                            </div>
+                        </div>
+                        <div class="savingboxescontainer">
+                            <div class="Savingsboxes">
+                                <div class="savedbox">
+                                    <span class="savedBoxText">Top up game</span>
+                                    <div class="amountMoneyBar">
+                                        <span class="savedBoxElement9"></span>
+                                        <span class="savedBoxElement10"></span>
+                                    </div>
+                                </div>
+                                <span class="amountValue">$170</span>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="AllExpenses-HistoryTrasactions">
+                    <div class="AllExpenses">
+                        <div class="TopExpenses">
+                            <h3>All Expenses</h3>
+                            <div id="IconsAndMonth">
+                                    <span id="calendaricon" class="material-symbols-outlined">event_note</span>
+                                    <span class="boxtext">6 Month</span>
+                                    <span id="calendaricon" class="material-symbols-outlined">keyboard_arrow_down</span>
+                            </div>
+                        </div>
+                        <div class="MidExpenses">
+                            <div class="daily-weekly-monthly-boxes">
+                                <h4 class="daily-weekly-monthly-text">Daily</h4>
+                                <span class="balance-currency-info1">$475</span>
+                            </div>
+                            <div class="daily-weekly-monthly-boxes">
+                                <h4 class="daily-weekly-monthly-text">Weekly</h4>
+                                <span class="balance-currency-info1">$3,327</span>
+                            </div>
+                            <div class="daily-weekly-monthly-boxes">
+                                <h4 class="daily-weekly-monthly-text">Monthly</h4>
+                                <span class="balance-currency-info1">$12,131</span>
+                            </div>
+                        </div>
+                        <div class="BottomExpenses">
+                            <img class="piegraphmain" src="/imgs/pieGraph.jpg" alt="PieGraph">
+                            <div class="bottombox-piegraphelements">
+                                <div class="graphelement">
+                                    <div class="circle1"></div>
+                                    <span class="daily-weekly-monthly-text">Shoping</span>
+                                </div>
+                                <div class="graphelement">
+                                    <div class="circle2"></div>
+                                    <span class="daily-weekly-monthly-text">Workspace</span>
+                                </div>
+                                <div class="graphelement">
+                                    <div class="circle3"></div>
+                                    <span class="daily-weekly-monthly-text">Platform</span>
+                                </div>
+                                <div class="graphelement">
+                                    <div class="circle4"></div>
+                                    <span class="daily-weekly-monthly-text">Entertainments</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="HistoryTransactions">
+                        <div class="topHistoryTransactions">
+                            <h3>History Transactions</h3>
+                            <span class="ViewAll">View all</span>
+                        </div>
+                        <div class="bottomHistoryTransactions">
+                            <div class="Transactionboxes">
+                                <div class="leftBottomTransactionBox">
+                                    <span id="bottomTransactionIcon" class="material-symbols-outlined">arrow_circle_down</span>
+                                    <div class="middleBottombox">
+                                        <span class="Boldbottomtransactiontext">Order Revenue</span>
+                                        <span class="bottomtransactiontext">Apr 27, 22</span>
+                                    </div>
+                                </div>
+                                <div class="rightBottomTransactionBox">
+                                    <span id="plusSign" class="material-symbols-outlined">add</span>
+                                    <span id="positiveGreen" class="Boldbottomtransactiontext">$874</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="bottomHistoryTransactions">
+                            <div class="Transactionboxes">
+                                <div class="leftBottomTransactionBox">
+                                    <span id="bottomTransactionIcon" class="material-symbols-outlined">arrows_left_right_circle</span>
+                                    <div class="middleBottombox">
+                                        <span class="Boldbottomtransactiontext">Withdrawal Initiated</span>
+                                        <span class="bottomtransactiontext">Apr 25, 22</span>
+                                    </div>
+                                </div>
+                                <div class="rightBottomTransactionBox">
+                                    <span id="minusSign" class="material-symbols-outlined">remove</span>
+                                    <span id="negativeRed" class="Boldbottomtransactiontext">$2490</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="bottomHistoryTransactions">
+                            <div class="Transactionboxes">
+                                <div class="leftBottomTransactionBox">
+                                    <span id="bottomTransactionIcon" class="material-symbols-outlined">arrow_circle_down</span>
+                                    <div class="middleBottombox">
+                                        <span class="Boldbottomtransactiontext">Order Revenue</span>
+                                        <span class="bottomtransactiontext">Mar 1, 22</span>
+                                    </div>
+                                </div>
+                                <div class="rightBottomTransactionBox">
+                                    <span id="plusSign" class="material-symbols-outlined">add</span>
+                                    <span id="positiveGreen" class="Boldbottomtransactiontext">$126</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+        </main>
+    </div>
+</body>
+</html>
